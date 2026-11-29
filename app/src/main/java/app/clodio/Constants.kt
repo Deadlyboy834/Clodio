@@ -12,15 +12,24 @@ object Constants {
     object Boxes {
         val ROUNDED_BOX: RoundedCornerShape = RoundedCornerShape(10.dp)
     }
-}
 
-// AlarmBox
-val ALARM_BOX_HEIGHT: Dp = 100.dp
-val ALARM_BOX_COLOR: Color = Color(0xFF2C2C2C)
-val ALARM_BOX_TIME_PADDING: Dp = 15.dp
-val ALARM_BOX_TIME_FONT_SIZE: TextUnit = 30.sp
-val ALARM_BOX_TIME_FONT_WEIGHT: FontWeight = FontWeight(450)
+    object AlarmBox {
+        val HEIGHT: Dp = 100.dp
+        val COLOR: Color = Color(0xFF2C2C2C)
+        object Time {
+            val FONT_SIZE: TextUnit = 30.sp
+            val FONT_WEIGHT: FontWeight = FontWeight(450)
+            val PADDING: Dp = 15.dp
+        }
 
-object Routes {
-    const val HOME: String = "home"
+        object Name {
+            val FONT_SIZE: TextUnit = 25.sp
+            val FONT_WEIGHT: FontWeight = FontWeight(400)
+            val PADDING: Dp = 10.dp
+        }
+    }
+
+    object Routes {
+        const val HOME: String = "home"
+    }
 }

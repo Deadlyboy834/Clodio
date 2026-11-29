@@ -12,11 +12,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import app.clodio.ALARM_BOX_COLOR
-import app.clodio.ALARM_BOX_HEIGHT
-import app.clodio.ALARM_BOX_TIME_FONT_SIZE
-import app.clodio.ALARM_BOX_TIME_FONT_WEIGHT
-import app.clodio.ALARM_BOX_TIME_PADDING
+import app.clodio.Constants.AlarmBox
+import app.clodio.Constants.AlarmBox.Name
+import app.clodio.Constants.AlarmBox.Time
 import app.clodio.Constants.Boxes.ROUNDED_BOX
 
 @Composable
@@ -24,21 +22,23 @@ fun AlarmBox(alarmData : AlarmData) {
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .height(ALARM_BOX_HEIGHT)
+            .height(AlarmBox.HEIGHT)
             .background(
-                color = ALARM_BOX_COLOR,
+                color = AlarmBox.COLOR,
                 shape = ROUNDED_BOX
             )
     ) {
+        // Time
         Text(
             text = alarmData.time.toString(),
-            fontSize = ALARM_BOX_TIME_FONT_SIZE,
-            fontWeight = ALARM_BOX_TIME_FONT_WEIGHT,
+            fontSize = Time.FONT_SIZE,
+            fontWeight = Time.FONT_WEIGHT,
             modifier = Modifier
                 .align(Alignment.CenterStart)
-                .padding(start = ALARM_BOX_TIME_PADDING)
+                .padding(start = Time.PADDING)
         )
 
+        // Enable & Disable
         Switch(
             modifier = Modifier
                 .align(Alignment.CenterEnd)
@@ -47,6 +47,15 @@ fun AlarmBox(alarmData : AlarmData) {
             onCheckedChange = {
                 alarmData.enabled.value = it
             }
+        )
+
+        Text(
+            text = alarmData.name,
+            fontSize = Name.FONT_SIZE,
+            fontWeight = Name.FONT_WEIGHT,
+            modifier = Modifier
+                .align(Alignment.TopCenter)
+                .padding(top = Name.PADDING)
         )
     }
 }

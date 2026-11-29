@@ -7,6 +7,7 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import app.clodio.Constants.Routes.HOME
 import app.clodio.screens.Home
 
 class MainActivity : ComponentActivity() {
@@ -25,9 +26,9 @@ fun App() {
 
     NavHost(
         navController = appController,
-        startDestination = Routes.HOME
+        startDestination = HOME
     ) {
-        composable(Routes.HOME) {
+        composable(HOME) {
             Home()
         }
     }
