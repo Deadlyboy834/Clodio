@@ -23,9 +23,21 @@ object Constants {
         }
 
         object Name {
-            val FONT_SIZE: TextUnit = 25.sp
+            val FONT_SIZE: TextUnit = 20.sp
             val FONT_WEIGHT: FontWeight = FontWeight(400)
-            val PADDING: Dp = 10.dp
+            val PADDING: Dp = 15.dp
+        }
+
+        object Days {
+            val days = listOf('S', 'M', 'T', 'W', 'T', 'F', 'S')
+
+            val FONT_SIZE: TextUnit = 16.sp
+            val HORIZONTAL_PADDING: Dp = 10.dp
+            val VERTICAL_PADDING: Dp = 15.dp
+            val ENABLED_FONT_WEIGHT: FontWeight = FontWeight(600)
+            val DISABLED_FONT_WEIGHT: FontWeight = FontWeight(400)
+            val ENABLED_FONT_COLOR: Color = Color(0xFFFFFFFF)
+            val DISABLED_FONT_COLOR: Color = Color(0xFF000000)
         }
     }
 
