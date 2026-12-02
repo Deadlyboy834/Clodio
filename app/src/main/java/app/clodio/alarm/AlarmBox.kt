@@ -1,6 +1,7 @@
 package app.clodio.alarm
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 
 import androidx.compose.foundation.layout.Box
@@ -14,19 +15,24 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.navigation.NavController
 import app.clodio.Constants
 import app.clodio.Constants.AlarmBox
 import app.clodio.Constants.AlarmBox.Days
 import app.clodio.Constants.AlarmBox.Name
 import app.clodio.Constants.AlarmBox.Time
 import app.clodio.Constants.Boxes.ROUNDED_BOX
+import app.clodio.Constants.Routes.ALARM_EDITOR
 
 @Composable
-fun AlarmBox(alarmData : AlarmData) {
+fun AlarmBox(alarmData : AlarmData, appController: NavController) {
     Box(
         modifier = Modifier
             .fillMaxWidth()
             .height(AlarmBox.HEIGHT)
+            .clickable {
+                appController.navigate(route=ALARM_EDITOR)
+            }
             .background(
                 color = AlarmBox.COLOR,
                 shape = ROUNDED_BOX

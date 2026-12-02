@@ -13,12 +13,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
+import androidx.navigation.NavController
 import app.clodio.Constants.Boxes.ROUNDED_BOX
 import app.clodio.Constants.AlarmList
 import app.clodio.alarm.AlarmData.Companion.getRandomAlarm
 
 @Composable
-fun AlarmList() {
+fun AlarmList(appController: NavController) {
     LazyColumn(
         modifier = Modifier
             .offset(
@@ -41,7 +42,7 @@ fun AlarmList() {
         val randomAlarmData: List<AlarmData> = (1..10).map{getRandomAlarm()}
 
         items(randomAlarmData) { alarm ->
-            AlarmBox(alarmData = alarm)
+            AlarmBox(alarmData = alarm, appController)
         }
     }
 }

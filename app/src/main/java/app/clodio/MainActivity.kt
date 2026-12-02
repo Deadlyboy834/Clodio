@@ -7,7 +7,9 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import app.clodio.Constants.Routes.ALARM_EDITOR
 import app.clodio.Constants.Routes.HOME
+import app.clodio.screens.AlarmEditor
 import app.clodio.screens.Home
 
 class MainActivity : ComponentActivity() {
@@ -28,8 +30,12 @@ fun App() {
         navController = appController,
         startDestination = HOME
     ) {
-        composable(HOME) {
-            Home()
+        composable(route=HOME) {
+            Home(appController)
+        }
+
+        composable(route=ALARM_EDITOR) {
+            AlarmEditor()
         }
     }
 }
