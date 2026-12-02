@@ -4,11 +4,13 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
@@ -29,9 +31,11 @@ fun AlarmList() {
                 })
             .fillMaxWidth(fraction = AlarmList.WIDTH_FRACTION)
             .fillMaxHeight(fraction = AlarmList.HEIGHT_FRACTION)
+            .clip(shape=ROUNDED_BOX)
+            .navigationBarsPadding()
             .background(
                 Color.DarkGray,
-                shape = ROUNDED_BOX
+                shape=ROUNDED_BOX
             ),
         verticalArrangement = Arrangement.spacedBy(AlarmList.ITEM_SPACING)
     ) {
