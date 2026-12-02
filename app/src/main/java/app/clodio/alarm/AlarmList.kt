@@ -12,8 +12,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
-import androidx.compose.ui.unit.dp
 import app.clodio.Constants.Boxes.ROUNDED_BOX
+import app.clodio.Constants.AlarmList
 import app.clodio.alarm.AlarmData.Companion.getRandomAlarm
 
 @Composable
@@ -22,18 +22,18 @@ fun AlarmList() {
         modifier = Modifier
             .offset(
                 x = with(receiver = LocalDensity.current) {
-                    (LocalWindowInfo.current.containerSize.width * 0.025f).toDp()
+                    (LocalWindowInfo.current.containerSize.width * AlarmList.HORIZONTAL_OFFSET_FRACTION).toDp()
                 },
                 y = with(receiver = LocalDensity.current) {
-                (LocalWindowInfo.current.containerSize.height * 0.35f).toDp()
-            })
-            .fillMaxWidth(fraction = 0.95f)
-            .fillMaxHeight(fraction = 0.65f)
+                    (LocalWindowInfo.current.containerSize.height * AlarmList.VERTICAL_OFFSET_FRACTION).toDp()
+                })
+            .fillMaxWidth(fraction = AlarmList.WIDTH_FRACTION)
+            .fillMaxHeight(fraction = AlarmList.HEIGHT_FRACTION)
             .background(
                 Color.DarkGray,
                 shape = ROUNDED_BOX
             ),
-        verticalArrangement = Arrangement.spacedBy(20.dp)
+        verticalArrangement = Arrangement.spacedBy(AlarmList.ITEM_SPACING)
     ) {
         val randomAlarmData: List<AlarmData> = (1..10).map{getRandomAlarm()}
 

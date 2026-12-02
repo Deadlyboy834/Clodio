@@ -14,7 +14,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import app.clodio.Constants.AlarmBox
 import app.clodio.Constants.AlarmBox.Days
 import app.clodio.Constants.AlarmBox.Name
@@ -46,7 +45,7 @@ fun AlarmBox(alarmData : AlarmData) {
         Switch(
             modifier = Modifier
                 .align(Alignment.CenterEnd)
-                .padding(end = 30.dp),
+                .padding(end = AlarmBox.SWITCH_PADDING),
             checked = alarmData.enabled.value,
             onCheckedChange = {
                 alarmData.enabled.value = it
@@ -82,7 +81,7 @@ fun DaysEnabled(
     ) {
         items(count=7) { index ->
             val state: Boolean = daysEnabled[index]
-            val letter: Char = Days.days[index]
+            val letter: Char = Days.DAYS[index]
 
             Text(
                 text = letter.toString(),
