@@ -14,12 +14,15 @@ object Constants {
     }
 
     object Home {
-        val COLOR: Color = Color(0xFF000000)
+        val COLOR: Color = Color(0xFF101820)
     }
+
+    val PRIMARY_TEXT_COLOR: Color = Color(0xFFE5EAF0)
+    val SECONDARY_TEXT_COLOR: Color = Color(0xFF9AAAB8)
 
     object AlarmBox {
         val HEIGHT: Dp = 100.dp
-        val COLOR: Color = Color(0xFF2C2C2C)
+        val COLOR: Color = Color(0xFF202D38)
         object Time {
             val FONT_SIZE: TextUnit = 30.sp
             val FONT_WEIGHT: FontWeight = FontWeight(450)
@@ -39,9 +42,9 @@ object Constants {
             val HORIZONTAL_PADDING: Dp = 10.dp
             val VERTICAL_PADDING: Dp = 15.dp
             val ENABLED_FONT_WEIGHT: FontWeight = FontWeight(600)
-            val ENABLED_FONT_COLOR: Color = Color(0xFFFFFFFF)
+            val ENABLED_FONT_COLOR: Color = PRIMARY_TEXT_COLOR
             val DISABLED_FONT_WEIGHT: FontWeight = FontWeight(400)
-            val DISABLED_FONT_COLOR: Color = Color(0xFF000000)
+            val DISABLED_FONT_COLOR: Color = SECONDARY_TEXT_COLOR
         }
 
         val SWITCH_PADDING: Dp = 30.dp
@@ -53,6 +56,7 @@ object Constants {
         const val HORIZONTAL_OFFSET_FRACTION = 0.025f
         const val VERTICAL_OFFSET_FRACTION = 0.35f
         val ITEM_SPACING = 20.dp
+        val BACKGROUND_COLOR: Color = Color(0xFF101820)
     }
 
     object Routes {

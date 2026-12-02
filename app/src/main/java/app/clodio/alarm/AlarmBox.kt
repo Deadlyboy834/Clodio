@@ -14,6 +14,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import app.clodio.Constants
 import app.clodio.Constants.AlarmBox
 import app.clodio.Constants.AlarmBox.Days
 import app.clodio.Constants.AlarmBox.Name
@@ -36,6 +37,7 @@ fun AlarmBox(alarmData : AlarmData) {
             text = alarmData.time.toString(),
             fontSize = Time.FONT_SIZE,
             fontWeight = Time.FONT_WEIGHT,
+            color = Constants.PRIMARY_TEXT_COLOR,
             modifier = Modifier
                 .align(Alignment.CenterStart)
                 .padding(start = Time.PADDING)
@@ -56,6 +58,7 @@ fun AlarmBox(alarmData : AlarmData) {
             text = alarmData.name,
             fontSize = Name.FONT_SIZE,
             fontWeight = Name.FONT_WEIGHT,
+            color = Constants.PRIMARY_TEXT_COLOR,
             modifier = Modifier
                 .align(Alignment.TopCenter)
                 .padding(top = Name.PADDING)

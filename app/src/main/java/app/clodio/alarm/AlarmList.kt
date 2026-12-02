@@ -11,7 +11,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
 import app.clodio.Constants.Boxes.ROUNDED_BOX
@@ -34,7 +33,7 @@ fun AlarmList() {
             .clip(shape=ROUNDED_BOX)
             .navigationBarsPadding()
             .background(
-                Color.DarkGray,
+                AlarmList.BACKGROUND_COLOR,
                 shape=ROUNDED_BOX
             ),
         verticalArrangement = Arrangement.spacedBy(AlarmList.ITEM_SPACING)
