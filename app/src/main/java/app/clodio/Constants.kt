@@ -62,5 +62,6 @@ object Constants {
     object Routes {
         const val HOME: String = "home"
         const val ALARM_EDITOR: String = "alarm_editor"
+        const val SETTINGS: String = "settings"
     }
 }

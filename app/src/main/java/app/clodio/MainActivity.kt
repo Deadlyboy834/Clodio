@@ -9,8 +9,10 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import app.clodio.Constants.Routes.ALARM_EDITOR
 import app.clodio.Constants.Routes.HOME
+import app.clodio.Constants.Routes.SETTINGS
 import app.clodio.screens.AlarmEditor
 import app.clodio.screens.Home
+import app.clodio.screens.Settings
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,6 +38,10 @@ fun App() {
 
         composable(route=ALARM_EDITOR) {
             AlarmEditor()
+        }
+
+        composable(route=SETTINGS) {
+            Settings()
         }
     }
 }
