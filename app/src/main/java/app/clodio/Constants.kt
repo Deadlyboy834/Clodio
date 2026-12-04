@@ -51,11 +51,8 @@ object Constants {
     }
 
     object AlarmList {
-        const val WIDTH_FRACTION = 0.95f
-        const val HEIGHT_FRACTION = 0.65f
-        const val HORIZONTAL_OFFSET_FRACTION = 0.025f
-        const val VERTICAL_OFFSET_FRACTION = 0.35f
-        val ITEM_SPACING = 20.dp
+        val OUTER_MARGIN: Dp = 5.dp
+        val ITEM_SPACING: Dp = 20.dp
         val BACKGROUND_COLOR: Color = Color(0xFF101820)
     }
 

@@ -34,7 +34,7 @@ fun Home(appController: NavController) {
                     .fillMaxSize()
                     .background(color=Home.COLOR)
                     .padding(paddingValues=innerPadding),
-                contentAlignment = Alignment.TopStart
+                contentAlignment = Alignment.Center
             ) {
                 AlarmList(appController)
             }
